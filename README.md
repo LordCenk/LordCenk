@@ -3,7 +3,7 @@ Hi 👋, I'm Shashank Agrawal
 </h1>
 
 <h3 align="center">
-Java Backend Developer | Full Stack Developer 
+Backend Developer 
 </h3>
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,spring,hibernate,python,fastapi,react,nodejs,postgres,mongodb,redis,docker,git,github,linux,vscode,idea,postman,tensorflow,pytorch" />
